@@ -1,6 +1,12 @@
 # analisis-frekuensi-magnitudo-gempa
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Bencana%20%26%20Kebencanaan-F97316?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Analisis seismisitas: estimasi a dan b-value Gutenberg-Richter dengan MLE Aki-Utsu, fit hukum Omori untuk gempa susulan, dan visualisasi.
+
+![Preview analisis-frekuensi-magnitudo-gempa](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -39,3 +45,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
